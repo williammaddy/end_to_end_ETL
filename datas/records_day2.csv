@@ -1,0 +1,5 @@
+date,transaction_id,customer_id,customer_name,product_id,product_name,price,Qty
+2026-01-16,101,99,Alice Johnson,1,Wireless Mouse,25.00,2
+2026-01-16,102,88,Bob Smith,2,Mechanical Keyboard,75.00,1
+2026-01-16,103,99,Alice Johnson,3,HDMI Cable,12.00,3
+2026-01-16,104,77,Charlie Day,1,Wireless Mouse,25.00,1

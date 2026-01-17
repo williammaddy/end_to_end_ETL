@@ -1,0 +1,5 @@
+date,transaction_id,customer_id,customer_name,product_id,product_name,price,Qty
+2026-01-17,105,66,Diana Prince,4,USB-C Charger,30.00,1
+2026-01-17,106,88,Bob Smith,1,Wireless Mouse,25.00,1
+2026-01-17,107,55,Edward Norton,5,Laptop Stand,45.00,1
+2026-01-17,108,66,Diana Prince,3,HDMI Cable,12.00,2
